@@ -1,6 +1,6 @@
 ---
 name: apa7-citation
-description: Complete APA 7th edition reference formatting guidelines. Use when user asks about APA citation rules, in-text citations, reference list formatting, hanging indent, author formatting, DOI/URL rules, or needs to format academic references. Trigger words: APA, APA 7, citation, reference, 引用, 参考文献, 悬挂缩进.
+description: Complete APA 7th edition reference formatting guidelines. Use when user asks about APA citation rules, in-text citations, reference list formatting, hanging indent, author formatting, DOI/URL rules, or needs to format academic references. Trigger words — APA, APA 7, citation, reference, 引用, 参考文献, 悬挂缩进.
 ---
 
 # APA 7 Citation
