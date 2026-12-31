@@ -65,5 +65,4 @@ ln -s ~/.agents/skills/apa7-citation ~/.claude/skills/apa7-citation
 | [portfolio-site-kit](https://github.com/IcarusYe12138/portfolio-site-kit) | 零构建三语（EN / 简中 / 繁中）个人作品集静态站方法论，兼顾海外与内地可达 |
 | [html-research-dashboard](https://github.com/IcarusYe12138/html-research-dashboard) | 单文件零依赖 HTML 决策仪表盘与调研报告（Linear、Apple/Kimi、报刊风） |
 | [polyu-course-site](https://github.com/IcarusYe12138/polyu-course-site) | 非官方理大（PolyU）学生工具：将课程大纲与作业要求转为双语单文件 HTML 网页 |
-| [apa7-citation](https://github.com/IcarusYe12138/apa7-citation) | 完整 APA 第 7 版引用、参考文献列表、悬挂缩进与 APA 6→7 规则 |
 | [codex-transcript](https://github.com/IcarusYe12138/codex-transcript) | 将 Codex CLI JSONL 会话导出为双语单文件 HTML 审计记录（自动脱敏） |
