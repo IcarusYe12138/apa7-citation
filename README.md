@@ -1,207 +1,73 @@
-# APA 7 Reference by Icarus
+# APA 7 Citation
 
-Complete APA 7th edition citation and formatting skill for AI coding agents.
+English | [繁體中文（香港）](README.zh-HK.md) | [简体中文](README.zh-CN.md)
 
-**Languages**: [English](#english) | [简体中文](#简体中文) | [繁體中文](#繁體中文)
+![Format](https://img.shields.io/badge/Format-Agent%20Skill-2F2FE4?style=flat-square)
+![Standard](https://img.shields.io/badge/Standard-APA%207th%20Edition-2F2FE4?style=flat-square)
+![Use%20Case](https://img.shields.io/badge/Use%20Case-Academic%20Writing-2F2FE4?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-2F2FE4?style=flat-square)
 
----
+**APA 7 Citation** is a lightweight AI agent skill providing complete **APA 7th edition citation and reference formatting guidelines** for academic writing — covering in-text citations, reference lists, hanging indents, DOI/URL rules, APA 6→7 differences, and common error checks. Compatible with Claude Code, Codex, and Antigravity.
 
-## English
+Released under the [MIT License](LICENSE).
 
-### Overview
-
-This skill provides comprehensive APA 7th edition guidelines for:
-- In-text citations (parenthetical & narrative)
-- Reference list formatting
-- Hanging indent setup
-- DOI/URL rules
-- Common reference types (journal, book, web, etc.)
-- APA 6 → 7 changes
-- Common errors and corrections
-
-### Installation
-
-**For Codex:**
-
-Codex automatically scans `~/.agents/skills/`. Simply clone:
-
-```bash
-git clone https://github.com/IcarusYe12138/apa7-reference-icarus.git ~/.agents/skills/apa7-reference-icarus
-```
-
-**For other agents:**
-
-Symlink or copy to your agent's skill directory:
-
-```bash
-ln -s ~/.agents/skills/apa7-reference-icarus ~/.claude/skills/apa7-reference-icarus
-```
-
-### Usage
-
-Trigger phrases:
-- "APA citation"
-- "reference format"
-- "hanging indent"
-
-The skill activates automatically when APA-related questions are detected.
-
-### Features
+## What It Covers
 
 | Feature | Coverage |
-|---------|----------|
-| In-text citations | All author counts, special cases |
-| Reference list | Complete formatting rules |
-| Reference types | 7+ types with examples |
-| Formatting | Hanging indent, spacing, sorting |
-| APA 6→7 | Key differences |
-| Error checking | Common mistakes table |
+| --- | --- |
+| In-text citations | Parenthetical & narrative citations, all author counts, special cases |
+| Reference list | Complete formatting rules, ordering, double-spacing |
+| Reference types | 7+ core types (journal, book, chapter, website, report, etc.) with examples |
+| Layout & styling | Hanging indent setup, DOI/URL formatting |
+| APA 6 → 7 migration | Key changes between editions |
+| Error checking | Common mistakes and corrections table |
 
-### Version
-
-- **v1.0.0** (2026-11-21): Initial release
-
-### Author
-
-**Icarus Ye** ([@IcarusYe12138](https://github.com/IcarusYe12138))
-
-### License
-
-MIT License
-
----
-
-## 简体中文
-
-### 概述
-
-本 skill 提供完整的 APA 第 7 版引用格式指南：
-- 文内引用（括号式 & 叙述式）
-- 参考文献列表排版
-- 悬挂缩进设置
-- DOI/URL 规则
-- 常见文献类型（期刊、书籍、网页等）
-- APA 第 6 版到第 7 版的变化
-- 常见错误与修正
-
-### 安装
-
-**Codex 用户：**
-
-Codex 自动扫描 `~/.agents/skills/` 目录。直接克隆即可：
+## Install
 
 ```bash
-git clone https://github.com/IcarusYe12138/apa7-reference-icarus.git ~/.agents/skills/apa7-reference-icarus
+git clone https://github.com/IcarusYe12138/apa7-citation.git ~/.agents/skills/apa7-citation
 ```
 
-**其他 agent：**
-
-创建符号链接或复制到你的 skill 目录：
+For Claude Code or other agents, symlink into the agent's skills directory:
 
 ```bash
-ln -s ~/.agents/skills/apa7-reference-icarus ~/.claude/skills/apa7-reference-icarus
+ln -s ~/.agents/skills/apa7-citation ~/.claude/skills/apa7-citation
 ```
 
-### 使用方法
+## Usage
 
-触发词：
-- "APA 引用"
-- "参考文献格式"
-- "悬挂缩进"
+Once installed, the skill activates automatically when you ask about APA citations, reference lists, or formatting:
 
-检测到 APA 相关问题时，skill 会自动激活。
+- "Format this journal article in APA 7"
+- "Check my in-text citations for APA 7th edition errors"
+- "How do I set a hanging indent and format DOIs in APA 7?"
+- "Convert these APA 6 references to APA 7"
 
-### 功能特性
+## Frequently Asked Questions
 
-| 功能 | 覆盖范围 |
-|------|----------|
-| 文内引用 | 所有作者数量、特殊情况 |
-| 参考文献列表 | 完整排版规则 |
-| 文献类型 | 7+ 种类型附示例 |
-| 排版格式 | 悬挂缩进、行距、排序 |
-| APA 6→7 | 关键差异 |
-| 错误检查 | 常见错误对照表 |
+**What does this AI agent skill actually do?**  
+It equips coding and writing agents (Claude Code, Codex, Antigravity) with a concise, structured APA 7th edition rulebook so citations, reference lists, and formatting checks stay consistent during academic drafting.
 
-### 版本
+**Does it cover both in-text citations and reference list formatting?**  
+Yes — parenthetical and narrative in-text rules, all author-count tiers, hanging indents, DOI/URL conventions, and APA 6→7 changes are included in [`SKILL.md`](SKILL.md).
 
-- **v1.0.0**（2026-11-21）：初始版本
+**Are there any runtime dependencies?**  
+None. It is a single pure-Markdown `SKILL.md` file with zero external dependencies.
 
-### 作者
-
-**Icarus Ye**（[@IcarusYe12138](https://github.com/IcarusYe12138)）
-
-### 许可证
-
-MIT 许可证
-
----
-
-## 繁體中文
-
-### 概述
-
-本 skill 提供完整的 APA 第 7 版引用格式指南：
-- 文內引用（括號式 & 敘述式）
-- 參考文獻列表排版
-- 懸掛縮排設定
-- DOI/URL 規則
-- 常見文獻類型（期刊、書籍、網頁等）
-- APA 第 6 版到第 7 版的變化
-- 常見錯誤與修正
-
-### 安裝
-
-**Codex 使用者：**
-
-Codex 自動掃描 `~/.agents/skills/` 目錄。直接複製即可：
-
-```bash
-git clone https://github.com/IcarusYe12138/apa7-reference-icarus.git ~/.agents/skills/apa7-reference-icarus
-```
-
-**其他 agent：**
-
-建立符號連結或複製到你的 skill 目錄：
-
-```bash
-ln -s ~/.agents/skills/apa7-reference-icarus ~/.claude/skills/apa7-reference-icarus
-```
-
-### 使用方法
-
-觸發詞：
-- "APA 引用"
-- "參考文獻格式"
-- "懸掛縮排"
-
-檢測到 APA 相關問題時，skill 會自動啟動。
-
-### 功能特性
-
-| 功能 | 覆蓋範圍 |
-|------|----------|
-| 文內引用 | 所有作者數量、特殊情況 |
-| 參考文獻列表 | 完整排版規則 |
-| 文獻類型 | 7+ 種類型附範例 |
-| 排版格式 | 懸掛縮排、行距、排序 |
-| APA 6→7 | 關鍵差異 |
-| 錯誤檢查 | 常見錯誤對照表 |
-
-### 版本
-
-- **v1.0.0**（2026-11-21）：初始版本
-
-### 作者
-
-**Icarus Ye**（[@IcarusYe12138](https://github.com/IcarusYe12138)）
-
-### 許可證
-
-MIT 許可證
-
----
-
-## References
+## Official References
 
 - [APA Style Guidelines](https://apastyle.apa.org/style-grammar-guidelines)
 - [Academic Writer](https://academicwriter.apa.org/)
+
+## Related AI Agent Skills
+
+| Repository | Purpose |
+| --- | --- |
+| [html-ppt-editor](https://github.com/IcarusYe12138/html-ppt-editor) | Universal Material 3 Expressive preview HUD, in-browser visual editor, 15-locale/RTL UI, and vector PDF exporter for HTML decks |
+| [corporate-writing-skills](https://github.com/IcarusYe12138/corporate-writing-skills) | Bundled PR & corporate communications suite with Guardian-style English register and EN/ZH anti-AI polish |
+| [latex-cv](https://github.com/IcarusYe12138/latex-cv) | Prebuilt XeLaTeX CV/resume templates and agent-driven workflow to shape, page-fit, and compile PDFs |
+| [portfolio-site-kit](https://github.com/IcarusYe12138/portfolio-site-kit) | Zero-build trilingual (EN / 简中 / 繁中) personal portfolio static-site methodology for global + mainland-China reach |
+| [html-research-dashboard](https://github.com/IcarusYe12138/html-research-dashboard) | Single-file, zero-dependency HTML decision dashboards & research reports (Linear, Apple/Kimi, news-press skins) |
+| [polyu-course-site](https://github.com/IcarusYe12138/polyu-course-site) | Unofficial PolyU student skill turning syllabi and assignment briefs into bilingual HTML course pages |
+| [apa7-citation](https://github.com/IcarusYe12138/apa7-citation) | Complete APA 7th edition citation, reference-list, hanging-indent, and APA 6→7 rules for academic writing |
+| [codex-transcript](https://github.com/IcarusYe12138/codex-transcript) | Export Codex CLI JSONL session logs into single-file bilingual HTML transcripts with redacted secrets |
